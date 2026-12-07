@@ -1,10 +1,3 @@
-"""System Health Monitor - SkillMe Remote Internship (Week 1).
-
-A beginner-friendly desktop terminal utility built with the Python Standard
-Library to inspect disk space, calculate recursive folder size, list the
-largest files, summarize file extensions, and append scan reports to a log.
-"""
-
 from collections import Counter
 from datetime import datetime
 import os
@@ -16,7 +9,7 @@ LOG_FILENAME = "health_log.txt"
 
 
 def disk_usage(path):
-    """Return total, used, and free disk space in GB for the given path."""
+
     usage = shutil.disk_usage(path)
     total_gb = round(usage.total / BYTES_PER_GB, 2)
     used_gb = round(usage.used / BYTES_PER_GB, 2)
@@ -25,7 +18,7 @@ def disk_usage(path):
 
 
 def folder_size(path):
-    """Return the total size in bytes of all accessible files under path."""
+
     total_bytes = 0
 
     for root, _, files in os.walk(path, onerror=lambda _err: None):
@@ -43,7 +36,7 @@ def folder_size(path):
 
 
 def largest_files(path, n=5):
-    """Return up to n (size, filepath) tuples sorted from largest to smallest."""
+   
     if n <= 0:
         return []
 
@@ -65,7 +58,7 @@ def largest_files(path, n=5):
 
 
 def human_size(num_bytes):
-    """Convert a byte count into a human-readable string (B, KB, MB, GB, TB)."""
+    
     if num_bytes < 0:
         num_bytes = 0
 
@@ -83,7 +76,7 @@ def human_size(num_bytes):
 
 
 def extension_summary(path, top_n=8):
-    """Return top file extension counts under path as (extension, count) tuples."""
+    
     counts = Counter()
 
     for root, _, files in os.walk(path, onerror=lambda _err: None):

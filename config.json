@@ -1,0 +1,14 @@
+{
+    "min_free_percent": 20,
+    "disk_fail_percent": 5,
+    "max_folder_mb": 1000,
+    "folder_warn_percent": 80,
+    "large_file_mb": 500,
+    "max_large_files": 3,
+    "watch_folders": [
+        "."
+    ],
+    "disk_path": ".",
+    "backup_folder": "screenshots",
+    "max_file_age_days": 7
+}

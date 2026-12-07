@@ -1,0 +1,80 @@
+[
+    {
+        "run_id": 1,
+        "timestamp": "2026-12-08 03:36:16",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "OK",
+                "detail": "88.7% free (17.8 GB of 20.0 GB)"
+            },
+            {
+                "name": "Folder Size",
+                "status": "OK",
+                "detail": "29.6 MB / 1000 MB limit (1 folder(s))"
+            },
+            {
+                "name": "Large Files",
+                "status": "OK",
+                "detail": "0 files found (>500 MB)"
+            },
+            {
+                "name": "File Age",
+                "status": "OK",
+                "detail": "Latest file updated 4.6 day(s) ago (limit: 7 day(s))"
+            }
+        ]
+    },
+    {
+        "run_id": 2,
+        "timestamp": "2026-12-08 03:38:05",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "OK",
+                "detail": "88.7% free (17.8 GB of 20.0 GB)"
+            },
+            {
+                "name": "Folder Size",
+                "status": "OK",
+                "detail": "0.49 MB / 1000 MB limit (1 folder(s))"
+            },
+            {
+                "name": "Large Files",
+                "status": "OK",
+                "detail": "0 files found (>500 MB)"
+            },
+            {
+                "name": "File Age",
+                "status": "OK",
+                "detail": "Latest file updated 4.6 day(s) ago (limit: 7 day(s))"
+            }
+        ]
+    },
+    {
+        "run_id": 3,
+        "timestamp": "2026-12-08 03:41:05",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "OK",
+                "detail": "88.7% free (17.8 GB of 20.0 GB)"
+            },
+            {
+                "name": "Folder Size",
+                "status": "OK",
+                "detail": "0.52 MB / 1000 MB limit (1 folder(s))"
+            },
+            {
+                "name": "Large Files",
+                "status": "OK",
+                "detail": "0 files found (>500 MB)"
+            },
+            {
+                "name": "File Age",
+                "status": "OK",
+                "detail": "Latest file updated 4.6 day(s) ago (limit: 7 day(s))"
+            }
+        ]
+    }
+]
