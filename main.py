@@ -8,6 +8,7 @@ import sys
 
 from checks import create_checks
 from config import ConfigError, load_config
+from website_check import calculate_uptime_stats, save_uptime_csv
 
 MAX_HISTORY_RUNS = 50
 
@@ -33,6 +34,12 @@ def get_history_path():
     """Return the path to history.json inside the project directory."""
     base_dir = os.path.dirname(os.path.abspath(__file__))
     return os.path.join(base_dir, "history.json")
+
+
+def get_uptime_csv_path():
+    """Return the path to uptime.csv inside the project directory."""
+    base_dir = os.path.dirname(os.path.abspath(__file__))
+    return os.path.join(base_dir, "uptime.csv")
 
 
 def load_history(history_path):
@@ -137,11 +144,27 @@ def run_monitoring():
         print(format_status_line(result))
 
     print()
+    run_timestamp = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+
+    history_results = [
+        {
+            "name": item.get("name", "Unknown Check"),
+            "status": item.get("status", "FAIL"),
+            "detail": item.get("detail", ""),
+        }
+        for item in results
+    ]
     history_path = get_history_path()
     try:
-        save_run_to_history(history_path, results)
+        save_run_to_history(history_path, history_results)
     except OSError as exc:
         print(f"{YELLOW}[WARN] Could not save history.json: {exc}{RESET}")
+
+    csv_path = get_uptime_csv_path()
+    try:
+        save_uptime_csv(csv_path, results, run_timestamp)
+    except OSError as exc:
+        print(f"{YELLOW}[WARN] Could not save uptime.csv: {exc}{RESET}")
 
     print("=" * 40)
     print("Monitoring completed successfully!")
@@ -193,6 +216,57 @@ def show_summary():
     return 0
 
 
+def show_uptime_report():
+    """Read uptime.csv and print a formatted website uptime report table."""
+    csv_path = get_uptime_csv_path()
+    rows = calculate_uptime_stats(csv_path)
+
+    print("=" * 82)
+    print("                          WEBSITE UPTIME REPORT")
+    print("=" * 82)
+    print()
+
+    if not rows:
+        print("No website uptime data found. Run 'python main.py' first.")
+        print()
+        print("=" * 82)
+        return 0
+
+    url_width = max(25, min(42, max(len(r["url"]) for r in rows) + 2))
+    header = (
+        f"{'URL':<{url_width}} "
+        f"{'Checks':>6} "
+        f"{'Success':>7} "
+        f"{'Failed':>6} "
+        f"{'Uptime %':>9} "
+        f"{'Avg Latency':>12}"
+    )
+    print(header)
+    print("-" * len(header))
+
+    for row in rows:
+        url_display = row["url"]
+        if len(url_display) > url_width - 1:
+            url_display = url_display[: url_width - 4] + "..."
+        avg_text = (
+            f"{row['avg_response_ms']:.1f} ms"
+            if row["avg_response_ms"] is not None
+            else "N/A"
+        )
+        print(
+            f"{url_display:<{url_width}} "
+            f"{row['total']:>6} "
+            f"{row['success']:>7} "
+            f"{row['failed']:>6} "
+            f"{row['uptime_pct']:>8.1f}% "
+            f"{avg_text:>12}"
+        )
+
+    print()
+    print("=" * 82)
+    return 0
+
+
 def parse_args(argv=None):
     """Parse command-line arguments."""
     parser = argparse.ArgumentParser(
@@ -203,6 +277,11 @@ def parse_args(argv=None):
         action="store_true",
         help="Show total failure counts across all saved monitoring runs.",
     )
+    parser.add_argument(
+        "--uptime-report",
+        action="store_true",
+        help="Display website uptime statistics from uptime.csv.",
+    )
     return parser.parse_args(argv)
 
 
@@ -212,6 +291,8 @@ def main(argv=None):
     args = parse_args(argv)
     if args.summary:
         return show_summary()
+    if args.uptime_report:
+        return show_uptime_report()
     return run_monitoring()
 
 

@@ -10,5 +10,25 @@
     ],
     "disk_path": ".",
     "backup_folder": "screenshots",
-    "max_file_age_days": 7
+    "max_file_age_days": 7,
+    "sites": [
+        {
+            "url": "https://www.google.com",
+            "expected_word": "Google"
+        },
+        {
+            "url": "https://github.com",
+            "expected_word": "GitHub"
+        },
+        {
+            "url": "https://en.wikipedia.org",
+            "expected_word": "Wikipedia"
+        },
+        {
+            "url": "https://www.python.org",
+            "expected_word": "Python"
+        },
+        "https://example.com",
+        "https://this-domain-does-not-exist-12345.invalid"
+    ]
 }

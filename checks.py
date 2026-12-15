@@ -20,8 +20,12 @@ def register_check(check_cls):
 
 
 def create_checks(config):
-    """Instantiate all registered checks using the loaded configuration."""
-    return [check_cls(config) for check_cls in CHECK_REGISTRY]
+    """Instantiate all registered system and website checks using configuration."""
+    from website_check import create_website_checks
+
+    system_checks = [check_cls(config) for check_cls in CHECK_REGISTRY]
+    website_checks = create_website_checks(config)
+    return system_checks + website_checks
 
 
 def _validate_directory(folder_path):

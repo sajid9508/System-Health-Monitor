@@ -1,0 +1,19 @@
+Timestamp,URL,HTTP Status Code,Response Time (ms),Status,Details
+2026-12-15 10:38:31,https://www.google.com,200,1067.5,OK,OK
+2026-12-15 10:38:31,https://github.com,200,9470.6,WARN,Slow response (>2000 ms)
+2026-12-15 10:38:31,https://en.wikipedia.org,200,11901.8,WARN,Slow response (>2000 ms)
+2026-12-15 10:38:31,https://www.python.org,200,692.6,OK,OK
+2026-12-15 10:38:31,https://example.com,200,5749.0,WARN,Slow response (>2000 ms)
+2026-12-15 10:38:31,https://this-domain-does-not-exist-12345.invalid,N/A,N/A,FAIL,Connection error (unreachable or DNS lookup failed)
+2026-12-15 10:42:03,https://www.google.com,200,5667.3,WARN,Slow response (>2000 ms)
+2026-12-15 10:42:03,https://github.com,200,625.1,OK,OK
+2026-12-15 10:42:03,https://en.wikipedia.org,200,1322.6,OK,OK
+2026-12-15 10:42:03,https://www.python.org,200,11187.7,WARN,Slow response (>2000 ms)
+2026-12-15 10:42:03,https://example.com,200,5615.8,WARN,Slow response (>2000 ms)
+2026-12-15 10:42:03,https://this-domain-does-not-exist-12345.invalid,N/A,N/A,FAIL,Connection error (unreachable or DNS lookup failed)
+2026-12-15 10:42:46,https://www.google.com,200,422.3,OK,OK
+2026-12-15 10:42:46,https://github.com,200,477.3,OK,OK
+2026-12-15 10:42:46,https://en.wikipedia.org,200,5494.6,WARN,Slow response (>2000 ms)
+2026-12-15 10:42:46,https://www.python.org,200,182.5,OK,OK
+2026-12-15 10:42:46,https://example.com,200,172.6,OK,OK
+2026-12-15 10:42:46,https://this-domain-does-not-exist-12345.invalid,N/A,N/A,FAIL,Connection error (unreachable or DNS lookup failed)

@@ -71,6 +71,25 @@ def validate_config(config):
     config.setdefault("max_file_age_days", 7)
     _validate_range(config, "max_file_age_days", min_val=0, allow_equal_min=False)
 
+    config.setdefault("sites", [])
+    if not isinstance(config["sites"], list):
+        raise ConfigError("'sites' must be a list of URLs or site objects.")
+    for entry in config["sites"]:
+        if isinstance(entry, str):
+            if not entry.strip():
+                raise ConfigError("Entries in 'sites' cannot be empty strings.")
+        elif isinstance(entry, dict):
+            url = entry.get("url")
+            if not isinstance(url, str) or not url.strip():
+                raise ConfigError("Each site object in 'sites' must have a non-empty 'url'.")
+            expected_word = entry.get("expected_word")
+            if expected_word is not None and not isinstance(expected_word, str):
+                raise ConfigError("'expected_word' in 'sites' must be a string.")
+        else:
+            raise ConfigError(
+                "Each entry in 'sites' must be a URL string or a dictionary with 'url'."
+            )
+
     return config
 
 
