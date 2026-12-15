@@ -17,3 +17,9 @@ Timestamp,URL,HTTP Status Code,Response Time (ms),Status,Details
 2026-12-15 10:42:46,https://www.python.org,200,182.5,OK,OK
 2026-12-15 10:42:46,https://example.com,200,172.6,OK,OK
 2026-12-15 10:42:46,https://this-domain-does-not-exist-12345.invalid,N/A,N/A,FAIL,Connection error (unreachable or DNS lookup failed)
+2026-12-15 10:46:25,https://www.google.com,200,10289.9,WARN,Slow response (>2000 ms)
+2026-12-15 10:46:25,https://github.com,200,5445.3,WARN,Slow response (>2000 ms)
+2026-12-15 10:46:25,https://en.wikipedia.org,200,563.9,OK,OK
+2026-12-15 10:46:25,https://www.python.org,200,233.9,OK,OK
+2026-12-15 10:46:25,https://example.com,200,5325.4,WARN,Slow response (>2000 ms)
+2026-12-15 10:46:25,https://this-domain-does-not-exist-12345.invalid,N/A,N/A,FAIL,Connection error (unreachable or DNS lookup failed)

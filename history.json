@@ -322,5 +322,61 @@
                 "detail": "HTTP N/A | N/A | Connection error (unreachable or DNS lookup failed)"
             }
         ]
+    },
+    {
+        "run_id": 10,
+        "timestamp": "2026-12-15 10:46:25",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "OK",
+                "detail": "88.7% free (17.8 GB of 20.0 GB)"
+            },
+            {
+                "name": "Folder Size",
+                "status": "OK",
+                "detail": "2.1 MB / 1000 MB limit (1 folder(s))"
+            },
+            {
+                "name": "Large Files",
+                "status": "OK",
+                "detail": "0 files found (>500 MB)"
+            },
+            {
+                "name": "File Age",
+                "status": "WARN",
+                "detail": "No files updated within 7 day(s) (latest: 7.3 days ago)"
+            },
+            {
+                "name": "Website (https://www.google.com)",
+                "status": "WARN",
+                "detail": "HTTP 200 | 10289.9 ms | Slow response (>2000 ms)"
+            },
+            {
+                "name": "Website (https://github.com)",
+                "status": "WARN",
+                "detail": "HTTP 200 | 5445.3 ms | Slow response (>2000 ms)"
+            },
+            {
+                "name": "Website (https://en.wikipedia.org)",
+                "status": "OK",
+                "detail": "HTTP 200 | 563.9 ms"
+            },
+            {
+                "name": "Website (https://www.python.org)",
+                "status": "OK",
+                "detail": "HTTP 200 | 233.9 ms"
+            },
+            {
+                "name": "Website (https://example.com)",
+                "status": "WARN",
+                "detail": "HTTP 200 | 5325.4 ms | Slow response (>2000 ms)"
+            },
+            {
+                "name": "Website (https://this-domain-does-not-exist-12345.invalid)",
+                "status": "FAIL",
+                "detail": "HTTP N/A | N/A | Connection error (unreachable or DNS lookup failed)"
+            }
+        ]
     }
 ]
