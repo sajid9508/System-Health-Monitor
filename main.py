@@ -5,9 +5,12 @@ from datetime import datetime
 import json
 import os
 import sys
+import time
 
+from alerts import AlertManager
 from checks import create_checks
 from config import ConfigError, load_config
+from dashboard import generate_html_dashboard
 from website_check import calculate_uptime_stats, save_uptime_csv
 
 MAX_HISTORY_RUNS = 50
@@ -40,6 +43,18 @@ def get_uptime_csv_path():
     """Return the path to uptime.csv inside the project directory."""
     base_dir = os.path.dirname(os.path.abspath(__file__))
     return os.path.join(base_dir, "uptime.csv")
+
+
+def get_alerts_log_path():
+    """Return the path to alerts.log inside the project directory."""
+    base_dir = os.path.dirname(os.path.abspath(__file__))
+    return os.path.join(base_dir, "alerts.log")
+
+
+def get_dashboard_path():
+    """Return the path to status.html inside the project directory."""
+    base_dir = os.path.dirname(os.path.abspath(__file__))
+    return os.path.join(base_dir, "status.html")
 
 
 def load_history(history_path):
@@ -109,8 +124,8 @@ def format_status_line(result):
     return f"{color}[{status}]{RESET} {name}: {detail}"
 
 
-def run_monitoring():
-    """Load config, run all registered checks, display results, and save history."""
+def run_monitoring(alert_manager=None, refresh_seconds=60):
+    """Load config, run all registered checks, display results, and save outputs."""
     try:
         config = load_config()
     except ConfigError as exc:
@@ -146,6 +161,18 @@ def run_monitoring():
     print()
     run_timestamp = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
 
+    if alert_manager is not None:
+        try:
+            events = alert_manager.process_results(results, timestamp=run_timestamp)
+        except OSError as exc:
+            print(f"{YELLOW}[WARN] Could not write alerts.log: {exc}{RESET}")
+            events = []
+        for event in events:
+            color = RED if event["type"] == "ALERT" else GREEN
+            print(f"{color}{event['message']}{RESET}")
+        if events:
+            print()
+
     history_results = [
         {
             "name": item.get("name", "Unknown Check"),
@@ -166,9 +193,48 @@ def run_monitoring():
     except OSError as exc:
         print(f"{YELLOW}[WARN] Could not save uptime.csv: {exc}{RESET}")
 
+    dashboard_path = get_dashboard_path()
+    try:
+        generate_html_dashboard(
+            results,
+            run_timestamp,
+            dashboard_path,
+            refresh_seconds=refresh_seconds,
+        )
+    except OSError as exc:
+        print(f"{YELLOW}[WARN] Could not generate status.html: {exc}{RESET}")
+
     print("=" * 40)
     print("Monitoring completed successfully!")
     print("=" * 40)
+    return 0
+
+
+def run_watch(interval=60, max_rounds=None):
+    """Run monitoring repeatedly at a fixed interval until interrupted."""
+    if interval <= 0:
+        print(f"{RED}[FAIL] Watch interval must be greater than 0 seconds.{RESET}")
+        return 1
+
+    alert_manager = AlertManager(log_path=get_alerts_log_path(), threshold=2)
+    round_number = 0
+
+    print(f"Starting scheduled monitoring every {interval} second(s). Press Ctrl+C to stop.")
+    try:
+        while True:
+            round_number += 1
+            print(f"\n--- Monitoring Round #{round_number} ---")
+            run_monitoring(alert_manager=alert_manager, refresh_seconds=interval)
+
+            if max_rounds is not None and round_number >= max_rounds:
+                break
+
+            print(f"Waiting {interval} second(s) before next round... (Ctrl+C to stop)")
+            time.sleep(interval)
+    except KeyboardInterrupt:
+        print("\nMonitoring stopped by user. Goodbye!")
+        return 0
+
     return 0
 
 
@@ -282,6 +348,18 @@ def parse_args(argv=None):
         action="store_true",
         help="Display website uptime statistics from uptime.csv.",
     )
+
+    subparsers = parser.add_subparsers(dest="command")
+    watch_parser = subparsers.add_parser(
+        "watch",
+        help="Run monitoring repeatedly on a fixed schedule.",
+    )
+    watch_parser.add_argument(
+        "--every",
+        type=int,
+        default=60,
+        help="Seconds to wait between monitoring rounds (default: 60).",
+    )
     return parser.parse_args(argv)
 
 
@@ -289,6 +367,8 @@ def main(argv=None):
     """CLI entry point."""
     enable_windows_ansi()
     args = parse_args(argv)
+    if args.command == "watch":
+        return run_watch(interval=args.every)
     if args.summary:
         return show_summary()
     if args.uptime_report:
