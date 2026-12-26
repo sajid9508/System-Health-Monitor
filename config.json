@@ -29,6 +29,7 @@
             "expected_word": "Python"
         },
         "https://example.com",
-        "https://this-domain-does-not-exist-12345.invalid"
+     
+        "http://localhost:8000/status.html"
     ]
 }

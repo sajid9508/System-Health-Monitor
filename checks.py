@@ -30,7 +30,12 @@ def create_checks(config):
 
 def _validate_directory(folder_path):
     """Return resolved path if folder exists and is readable; otherwise raise."""
-    resolved = os.path.abspath(os.path.expanduser(folder_path))
+    expanded = os.path.expanduser(folder_path)
+    if not os.path.isabs(expanded):
+        base_dir = os.path.dirname(os.path.abspath(__file__))
+        resolved = os.path.abspath(os.path.join(base_dir, expanded))
+    else:
+        resolved = os.path.abspath(expanded)
     if not os.path.exists(resolved):
         raise FileNotFoundError(f"Folder not found: '{folder_path}'")
     if not os.path.isdir(resolved):

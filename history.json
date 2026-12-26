@@ -1498,5 +1498,453 @@
                 "detail": "HTTP N/A | N/A | Connection error (unreachable or DNS lookup failed)"
             }
         ]
+    },
+    {
+        "run_id": 31,
+        "timestamp": "2026-12-26 12:19:53",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "OK",
+                "detail": "88.3% free (17.7 GB of 20.0 GB)"
+            },
+            {
+                "name": "Folder Size",
+                "status": "OK",
+                "detail": "34.0 MB / 1000 MB limit (1 folder(s))"
+            },
+            {
+                "name": "Large Files",
+                "status": "OK",
+                "detail": "0 files found (>500 MB)"
+            },
+            {
+                "name": "File Age",
+                "status": "OK",
+                "detail": "Latest file updated 2.1 day(s) ago (limit: 7 day(s))"
+            },
+            {
+                "name": "Website (https://www.google.com)",
+                "status": "OK",
+                "detail": "HTTP 200 | 379.7 ms"
+            },
+            {
+                "name": "Website (https://github.com)",
+                "status": "OK",
+                "detail": "HTTP 200 | 352.7 ms"
+            },
+            {
+                "name": "Website (https://en.wikipedia.org)",
+                "status": "OK",
+                "detail": "HTTP 200 | 997.7 ms"
+            },
+            {
+                "name": "Website (https://www.python.org)",
+                "status": "OK",
+                "detail": "HTTP 200 | 123.7 ms"
+            },
+            {
+                "name": "Website (https://example.com)",
+                "status": "OK",
+                "detail": "HTTP 200 | 137.9 ms"
+            },
+            {
+                "name": "Website (https://this-domain-does-not-exist-12345.invalid)",
+                "status": "FAIL",
+                "detail": "HTTP N/A | N/A | Connection error (unreachable or DNS lookup failed)"
+            }
+        ]
+    },
+    {
+        "run_id": 32,
+        "timestamp": "2026-12-26 12:20:48",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "OK",
+                "detail": "88.3% free (17.7 GB of 20.0 GB)"
+            },
+            {
+                "name": "Folder Size",
+                "status": "OK",
+                "detail": "34.0 MB / 1000 MB limit (1 folder(s))"
+            },
+            {
+                "name": "Large Files",
+                "status": "OK",
+                "detail": "0 files found (>500 MB)"
+            },
+            {
+                "name": "File Age",
+                "status": "OK",
+                "detail": "Latest file updated 2.1 day(s) ago (limit: 7 day(s))"
+            },
+            {
+                "name": "Website (https://www.google.com)",
+                "status": "OK",
+                "detail": "HTTP 200 | 337.3 ms"
+            },
+            {
+                "name": "Website (https://github.com)",
+                "status": "OK",
+                "detail": "HTTP 200 | 272.5 ms"
+            },
+            {
+                "name": "Website (https://en.wikipedia.org)",
+                "status": "OK",
+                "detail": "HTTP 200 | 1843.1 ms"
+            },
+            {
+                "name": "Website (https://www.python.org)",
+                "status": "OK",
+                "detail": "HTTP 200 | 191.0 ms"
+            },
+            {
+                "name": "Website (https://example.com)",
+                "status": "OK",
+                "detail": "HTTP 200 | 926.2 ms"
+            },
+            {
+                "name": "Website (https://this-domain-does-not-exist-12345.invalid)",
+                "status": "FAIL",
+                "detail": "HTTP N/A | N/A | Connection error (unreachable or DNS lookup failed)"
+            }
+        ]
+    },
+    {
+        "run_id": 33,
+        "timestamp": "2026-12-26 12:24:50",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "OK",
+                "detail": "88.3% free (17.7 GB of 20.0 GB)"
+            },
+            {
+                "name": "Folder Size",
+                "status": "OK",
+                "detail": "34.0 MB / 1000 MB limit (1 folder(s))"
+            },
+            {
+                "name": "Large Files",
+                "status": "OK",
+                "detail": "0 files found (>500 MB)"
+            },
+            {
+                "name": "File Age",
+                "status": "OK",
+                "detail": "Latest file updated 2.1 day(s) ago (limit: 7 day(s))"
+            },
+            {
+                "name": "Website (https://www.google.com)",
+                "status": "OK",
+                "detail": "HTTP 200 | 323.7 ms"
+            },
+            {
+                "name": "Website (https://github.com)",
+                "status": "OK",
+                "detail": "HTTP 200 | 302.0 ms"
+            },
+            {
+                "name": "Website (https://en.wikipedia.org)",
+                "status": "OK",
+                "detail": "HTTP 200 | 694.5 ms"
+            },
+            {
+                "name": "Website (https://www.python.org)",
+                "status": "OK",
+                "detail": "HTTP 200 | 177.0 ms"
+            },
+            {
+                "name": "Website (https://example.com)",
+                "status": "OK",
+                "detail": "HTTP 200 | 152.5 ms"
+            },
+            {
+                "name": "Website (https://this-domain-does-not-exist-12345.invalid)",
+                "status": "FAIL",
+                "detail": "HTTP N/A | N/A | Connection error (unreachable or DNS lookup failed)"
+            }
+        ]
+    },
+    {
+        "run_id": 34,
+        "timestamp": "2026-12-26 12:27:04",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "OK",
+                "detail": "88.3% free (17.7 GB of 20.0 GB)"
+            },
+            {
+                "name": "Folder Size",
+                "status": "OK",
+                "detail": "34.1 MB / 1000 MB limit (1 folder(s))"
+            },
+            {
+                "name": "Large Files",
+                "status": "OK",
+                "detail": "0 files found (>500 MB)"
+            },
+            {
+                "name": "File Age",
+                "status": "OK",
+                "detail": "Latest file updated 2.1 day(s) ago (limit: 7 day(s))"
+            },
+            {
+                "name": "Website (https://www.google.com)",
+                "status": "OK",
+                "detail": "HTTP 200 | 311.2 ms"
+            },
+            {
+                "name": "Website (https://github.com)",
+                "status": "OK",
+                "detail": "HTTP 200 | 309.7 ms"
+            },
+            {
+                "name": "Website (https://en.wikipedia.org)",
+                "status": "OK",
+                "detail": "HTTP 200 | 1585.8 ms"
+            },
+            {
+                "name": "Website (https://www.python.org)",
+                "status": "OK",
+                "detail": "HTTP 200 | 160.9 ms"
+            },
+            {
+                "name": "Website (https://example.com)",
+                "status": "OK",
+                "detail": "HTTP 200 | 168.7 ms"
+            },
+            {
+                "name": "Website (https://this-domain-does-not-exist-12345.invalid)",
+                "status": "FAIL",
+                "detail": "HTTP N/A | N/A | Connection error (unreachable or DNS lookup failed)"
+            }
+        ]
+    },
+    {
+        "run_id": 35,
+        "timestamp": "2026-12-26 12:30:51",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "OK",
+                "detail": "88.3% free (17.7 GB of 20.0 GB)"
+            },
+            {
+                "name": "Folder Size",
+                "status": "OK",
+                "detail": "34.1 MB / 1000 MB limit (1 folder(s))"
+            },
+            {
+                "name": "Large Files",
+                "status": "OK",
+                "detail": "0 files found (>500 MB)"
+            },
+            {
+                "name": "File Age",
+                "status": "OK",
+                "detail": "Latest file updated 2.1 day(s) ago (limit: 7 day(s))"
+            },
+            {
+                "name": "Website (https://www.google.com)",
+                "status": "OK",
+                "detail": "HTTP 200 | 263.5 ms"
+            },
+            {
+                "name": "Website (https://github.com)",
+                "status": "OK",
+                "detail": "HTTP 200 | 357.2 ms"
+            },
+            {
+                "name": "Website (https://en.wikipedia.org)",
+                "status": "OK",
+                "detail": "HTTP 200 | 1557.0 ms"
+            },
+            {
+                "name": "Website (https://www.python.org)",
+                "status": "OK",
+                "detail": "HTTP 200 | 142.3 ms"
+            },
+            {
+                "name": "Website (https://example.com)",
+                "status": "OK",
+                "detail": "HTTP 200 | 187.8 ms"
+            },
+            {
+                "name": "Website (https://this-domain-does-not-exist-12345.invalid)",
+                "status": "FAIL",
+                "detail": "HTTP N/A | N/A | Connection error (unreachable or DNS lookup failed)"
+            }
+        ]
+    },
+    {
+        "run_id": 36,
+        "timestamp": "2026-12-26 12:33:57",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "OK",
+                "detail": "88.3% free (17.7 GB of 20.0 GB)"
+            },
+            {
+                "name": "Folder Size",
+                "status": "OK",
+                "detail": "34.1 MB / 1000 MB limit (1 folder(s))"
+            },
+            {
+                "name": "Large Files",
+                "status": "OK",
+                "detail": "0 files found (>500 MB)"
+            },
+            {
+                "name": "File Age",
+                "status": "OK",
+                "detail": "Latest file updated 2.1 day(s) ago (limit: 7 day(s))"
+            },
+            {
+                "name": "Website (https://www.google.com)",
+                "status": "WARN",
+                "detail": "HTTP 200 | 20395.0 ms | Slow response (>2000 ms)"
+            },
+            {
+                "name": "Website (https://github.com)",
+                "status": "OK",
+                "detail": "HTTP 200 | 335.4 ms"
+            },
+            {
+                "name": "Website (https://en.wikipedia.org)",
+                "status": "OK",
+                "detail": "HTTP 200 | 584.6 ms"
+            },
+            {
+                "name": "Website (https://www.python.org)",
+                "status": "OK",
+                "detail": "HTTP 200 | 189.0 ms"
+            },
+            {
+                "name": "Website (https://example.com)",
+                "status": "OK",
+                "detail": "HTTP 200 | 171.0 ms"
+            },
+            {
+                "name": "Website (https://this-domain-does-not-exist-12345.invalid)",
+                "status": "FAIL",
+                "detail": "HTTP N/A | N/A | Connection error (unreachable or DNS lookup failed)"
+            }
+        ]
+    },
+    {
+        "run_id": 37,
+        "timestamp": "2026-12-26 12:39:39",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "OK",
+                "detail": "88.3% free (17.7 GB of 20.0 GB)"
+            },
+            {
+                "name": "Folder Size",
+                "status": "OK",
+                "detail": "34.1 MB / 1000 MB limit (1 folder(s))"
+            },
+            {
+                "name": "Large Files",
+                "status": "OK",
+                "detail": "0 files found (>500 MB)"
+            },
+            {
+                "name": "File Age",
+                "status": "OK",
+                "detail": "Latest file updated 2.1 day(s) ago (limit: 7 day(s))"
+            },
+            {
+                "name": "Website (https://www.google.com)",
+                "status": "OK",
+                "detail": "HTTP 200 | 297.4 ms"
+            },
+            {
+                "name": "Website (https://github.com)",
+                "status": "OK",
+                "detail": "HTTP 200 | 329.9 ms"
+            },
+            {
+                "name": "Website (https://en.wikipedia.org)",
+                "status": "OK",
+                "detail": "HTTP 200 | 604.4 ms"
+            },
+            {
+                "name": "Website (https://www.python.org)",
+                "status": "OK",
+                "detail": "HTTP 200 | 137.4 ms"
+            },
+            {
+                "name": "Website (https://example.com)",
+                "status": "OK",
+                "detail": "HTTP 200 | 177.9 ms"
+            },
+            {
+                "name": "Website (https://this-domain-does-not-exist-12345.invalid)",
+                "status": "FAIL",
+                "detail": "HTTP N/A | N/A | Connection error (unreachable or DNS lookup failed)"
+            }
+        ]
+    },
+    {
+        "run_id": 38,
+        "timestamp": "2026-12-26 12:44:28",
+        "results": [
+            {
+                "name": "Disk Space",
+                "status": "OK",
+                "detail": "88.3% free (17.7 GB of 20.0 GB)"
+            },
+            {
+                "name": "Folder Size",
+                "status": "OK",
+                "detail": "34.1 MB / 1000 MB limit (1 folder(s))"
+            },
+            {
+                "name": "Large Files",
+                "status": "OK",
+                "detail": "0 files found (>500 MB)"
+            },
+            {
+                "name": "File Age",
+                "status": "OK",
+                "detail": "Latest file updated 2.1 day(s) ago (limit: 7 day(s))"
+            },
+            {
+                "name": "Website (https://www.google.com)",
+                "status": "OK",
+                "detail": "HTTP 200 | 348.7 ms"
+            },
+            {
+                "name": "Website (https://github.com)",
+                "status": "OK",
+                "detail": "HTTP 200 | 298.7 ms"
+            },
+            {
+                "name": "Website (https://en.wikipedia.org)",
+                "status": "OK",
+                "detail": "HTTP 200 | 577.9 ms"
+            },
+            {
+                "name": "Website (https://www.python.org)",
+                "status": "OK",
+                "detail": "HTTP 200 | 154.6 ms"
+            },
+            {
+                "name": "Website (https://example.com)",
+                "status": "OK",
+                "detail": "HTTP 200 | 149.8 ms"
+            },
+            {
+                "name": "Website (http://localhost:8000/status.html)",
+                "status": "OK",
+                "detail": "HTTP 200 | 103.6 ms"
+            }
+        ]
     }
 ]

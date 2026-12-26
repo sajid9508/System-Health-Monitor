@@ -143,3 +143,51 @@ Timestamp,URL,HTTP Status Code,Response Time (ms),Status,Details
 2026-12-18 22:32:22,https://www.python.org,N/A,N/A,FAIL,Connection error (unreachable or DNS lookup failed)
 2026-12-18 22:32:22,https://example.com,N/A,N/A,FAIL,Connection error (unreachable or DNS lookup failed)
 2026-12-18 22:32:22,https://this-domain-does-not-exist-12345.invalid,N/A,N/A,FAIL,Connection error (unreachable or DNS lookup failed)
+2026-12-26 12:19:53,https://www.google.com,200,379.7,OK,OK
+2026-12-26 12:19:53,https://github.com,200,352.7,OK,OK
+2026-12-26 12:19:53,https://en.wikipedia.org,200,997.7,OK,OK
+2026-12-26 12:19:53,https://www.python.org,200,123.7,OK,OK
+2026-12-26 12:19:53,https://example.com,200,137.9,OK,OK
+2026-12-26 12:19:53,https://this-domain-does-not-exist-12345.invalid,N/A,N/A,FAIL,Connection error (unreachable or DNS lookup failed)
+2026-12-26 12:20:48,https://www.google.com,200,337.3,OK,OK
+2026-12-26 12:20:48,https://github.com,200,272.5,OK,OK
+2026-12-26 12:20:48,https://en.wikipedia.org,200,1843.1,OK,OK
+2026-12-26 12:20:48,https://www.python.org,200,191.0,OK,OK
+2026-12-26 12:20:48,https://example.com,200,926.2,OK,OK
+2026-12-26 12:20:48,https://this-domain-does-not-exist-12345.invalid,N/A,N/A,FAIL,Connection error (unreachable or DNS lookup failed)
+2026-12-26 12:24:50,https://www.google.com,200,323.7,OK,OK
+2026-12-26 12:24:50,https://github.com,200,302.0,OK,OK
+2026-12-26 12:24:50,https://en.wikipedia.org,200,694.5,OK,OK
+2026-12-26 12:24:50,https://www.python.org,200,177.0,OK,OK
+2026-12-26 12:24:50,https://example.com,200,152.5,OK,OK
+2026-12-26 12:24:50,https://this-domain-does-not-exist-12345.invalid,N/A,N/A,FAIL,Connection error (unreachable or DNS lookup failed)
+2026-12-26 12:27:04,https://www.google.com,200,311.2,OK,OK
+2026-12-26 12:27:04,https://github.com,200,309.7,OK,OK
+2026-12-26 12:27:04,https://en.wikipedia.org,200,1585.8,OK,OK
+2026-12-26 12:27:04,https://www.python.org,200,160.9,OK,OK
+2026-12-26 12:27:04,https://example.com,200,168.7,OK,OK
+2026-12-26 12:27:04,https://this-domain-does-not-exist-12345.invalid,N/A,N/A,FAIL,Connection error (unreachable or DNS lookup failed)
+2026-12-26 12:30:51,https://www.google.com,200,263.5,OK,OK
+2026-12-26 12:30:51,https://github.com,200,357.2,OK,OK
+2026-12-26 12:30:51,https://en.wikipedia.org,200,1557.0,OK,OK
+2026-12-26 12:30:51,https://www.python.org,200,142.3,OK,OK
+2026-12-26 12:30:51,https://example.com,200,187.8,OK,OK
+2026-12-26 12:30:51,https://this-domain-does-not-exist-12345.invalid,N/A,N/A,FAIL,Connection error (unreachable or DNS lookup failed)
+2026-12-26 12:33:57,https://www.google.com,200,20395.0,WARN,Slow response (>2000 ms)
+2026-12-26 12:33:57,https://github.com,200,335.4,OK,OK
+2026-12-26 12:33:57,https://en.wikipedia.org,200,584.6,OK,OK
+2026-12-26 12:33:57,https://www.python.org,200,189.0,OK,OK
+2026-12-26 12:33:57,https://example.com,200,171.0,OK,OK
+2026-12-26 12:33:57,https://this-domain-does-not-exist-12345.invalid,N/A,N/A,FAIL,Connection error (unreachable or DNS lookup failed)
+2026-12-26 12:39:39,https://www.google.com,200,297.4,OK,OK
+2026-12-26 12:39:39,https://github.com,200,329.9,OK,OK
+2026-12-26 12:39:39,https://en.wikipedia.org,200,604.4,OK,OK
+2026-12-26 12:39:39,https://www.python.org,200,137.4,OK,OK
+2026-12-26 12:39:39,https://example.com,200,177.9,OK,OK
+2026-12-26 12:39:39,https://this-domain-does-not-exist-12345.invalid,N/A,N/A,FAIL,Connection error (unreachable or DNS lookup failed)
+2026-12-26 12:44:28,https://www.google.com,200,348.7,OK,OK
+2026-12-26 12:44:28,https://github.com,200,298.7,OK,OK
+2026-12-26 12:44:28,https://en.wikipedia.org,200,577.9,OK,OK
+2026-12-26 12:44:28,https://www.python.org,200,154.6,OK,OK
+2026-12-26 12:44:28,https://example.com,200,149.8,OK,OK
+2026-12-26 12:44:28,http://localhost:8000/status.html,200,103.6,OK,OK
